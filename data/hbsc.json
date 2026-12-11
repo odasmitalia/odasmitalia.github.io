@@ -1,0 +1,23 @@
+[
+ {
+  "regione": "Italia",
+  "sesso": "T",
+  "eta": "tutte",
+  "valore": 13.5,
+  "nota": "HBSC 2022, uso problematico dei social media, dato nazionale ISS"
+ },
+ {
+  "regione": "Italia",
+  "sesso": "F",
+  "eta": 13,
+  "valore": 40,
+  "nota": "HBSC 2022, a rischio di uso problematico; valore approssimato dal testo ISS"
+ },
+ {
+  "regione": "Italia",
+  "sesso": "F",
+  "eta": 15,
+  "valore": 20,
+  "nota": "HBSC 2022, circa 1 su 5; valore approssimato dal testo ISS"
+ }
+]

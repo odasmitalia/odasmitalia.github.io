@@ -1,0 +1,189 @@
+[
+ {
+  "nome": "Progetto Itaca Milano",
+  "tipo": "Progetto Itaca",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "sito": "https://milano.progettoitaca.org",
+  "lat": 45.4642,
+  "lon": 9.19,
+  "verificato": "no",
+  "coord_nota": "centro città, non indirizzo della sede"
+ },
+ {
+  "nome": "Club Itaca Milano",
+  "tipo": "Club Itaca",
+  "citta": "Milano",
+  "regione": "Lombardia",
+  "sito": "https://milano.progettoitaca.org",
+  "lat": 45.4642,
+  "lon": 9.19,
+  "verificato": "no",
+  "coord_nota": "centro città, non indirizzo della sede"
+ },
+ {
+  "nome": "Progetto Itaca Torino",
+  "tipo": "Progetto Itaca",
+  "citta": "Torino",
+  "regione": "Piemonte",
+  "sito": "https://torino.progettoitaca.org",
+  "lat": 45.0703,
+  "lon": 7.6869,
+  "verificato": "no",
+  "coord_nota": "centro città, non indirizzo della sede"
+ },
+ {
+  "nome": "Progetto Itaca Brescia",
+  "tipo": "Progetto Itaca",
+  "citta": "Brescia",
+  "regione": "Lombardia",
+  "sito": "https://brescia.progettoitaca.org",
+  "lat": 45.5416,
+  "lon": 10.2118,
+  "verificato": "no",
+  "coord_nota": "centro città, non indirizzo della sede"
+ },
+ {
+  "nome": "Progetto Itaca Palermo",
+  "tipo": "Progetto Itaca",
+  "citta": "Palermo",
+  "regione": "Sicilia",
+  "sito": "https://palermo.progettoitaca.org",
+  "lat": 38.1157,
+  "lon": 13.3615,
+  "verificato": "no",
+  "coord_nota": "centro città, non indirizzo della sede"
+ },
+ {
+  "nome": "Progetto Itaca Roma",
+  "tipo": "Progetto Itaca",
+  "citta": "Roma",
+  "regione": "Lazio",
+  "sito": null,
+  "lat": 41.9028,
+  "lon": 12.4964,
+  "verificato": "no",
+  "coord_nota": "centro città, non indirizzo della sede"
+ },
+ {
+  "nome": "Progetto Itaca Firenze",
+  "tipo": "Progetto Itaca",
+  "citta": "Firenze",
+  "regione": "Toscana",
+  "sito": null,
+  "lat": 43.7696,
+  "lon": 11.2558,
+  "verificato": "no",
+  "coord_nota": "centro città, non indirizzo della sede"
+ },
+ {
+  "nome": "Progetto Itaca Parma",
+  "tipo": "Progetto Itaca",
+  "citta": "Parma",
+  "regione": "Emilia-Romagna",
+  "sito": null,
+  "lat": 44.8015,
+  "lon": 10.3279,
+  "verificato": "no",
+  "coord_nota": "centro città, non indirizzo della sede"
+ },
+ {
+  "nome": "Progetto Itaca Bologna",
+  "tipo": "Progetto Itaca",
+  "citta": "Bologna",
+  "regione": "Emilia-Romagna",
+  "sito": null,
+  "lat": 44.4949,
+  "lon": 11.3426,
+  "verificato": "no",
+  "coord_nota": "centro città, non indirizzo della sede"
+ },
+ {
+  "nome": "Progetto Itaca Rimini",
+  "tipo": "Progetto Itaca",
+  "citta": "Rimini",
+  "regione": "Emilia-Romagna",
+  "sito": null,
+  "lat": 44.0678,
+  "lon": 12.5695,
+  "verificato": "no",
+  "coord_nota": "centro città, non indirizzo della sede"
+ },
+ {
+  "nome": "Progetto Itaca Bergamo",
+  "tipo": "Progetto Itaca",
+  "citta": "Bergamo",
+  "regione": "Lombardia",
+  "sito": null,
+  "lat": 45.6983,
+  "lon": 9.6773,
+  "verificato": "no",
+  "coord_nota": "centro città, non indirizzo della sede"
+ },
+ {
+  "nome": "Progetto Itaca Padova",
+  "tipo": "Progetto Itaca",
+  "citta": "Padova",
+  "regione": "Veneto",
+  "sito": null,
+  "lat": 45.4064,
+  "lon": 11.8768,
+  "verificato": "no",
+  "coord_nota": "centro città, non indirizzo della sede"
+ },
+ {
+  "nome": "Progetto Itaca Napoli",
+  "tipo": "Progetto Itaca",
+  "citta": "Napoli",
+  "regione": "Campania",
+  "sito": null,
+  "lat": 40.8518,
+  "lon": 14.2681,
+  "verificato": "no",
+  "coord_nota": "centro città, non indirizzo della sede"
+ },
+ {
+  "nome": "Progetto Itaca Bari",
+  "tipo": "Progetto Itaca",
+  "citta": "Bari",
+  "regione": "Puglia",
+  "sito": null,
+  "lat": 41.1171,
+  "lon": 16.8719,
+  "verificato": "no",
+  "coord_nota": "centro città, non indirizzo della sede"
+ },
+ {
+  "nome": "Progetto Itaca Lecce",
+  "tipo": "Progetto Itaca",
+  "citta": "Lecce",
+  "regione": "Puglia",
+  "sito": null,
+  "lat": 40.3515,
+  "lon": 18.175,
+  "verificato": "no",
+  "coord_nota": "centro città, non indirizzo della sede"
+ },
+ {
+  "nome": "Progetto Itaca Campobasso",
+  "tipo": "Progetto Itaca",
+  "citta": "Campobasso",
+  "regione": "Molise",
+  "sito": null,
+  "lat": 41.5603,
+  "lon": 14.6627,
+  "verificato": "no",
+  "coord_nota": "centro città, non indirizzo della sede"
+ },
+ {
+  "nome": "Progetto Itaca Catanzaro-Lamezia",
+  "tipo": "Progetto Itaca",
+  "citta": "Catanzaro-Lamezia",
+  "regione": "Calabria",
+  "sito": null,
+  "lat": 38.9098,
+  "lon": 16.5877,
+  "verificato": "no",
+  "coord_nota": "centro città, non indirizzo della sede"
+ }
+]

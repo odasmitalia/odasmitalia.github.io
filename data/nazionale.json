@@ -1,0 +1,72 @@
+[
+ {
+  "id": "indice_sf36",
+  "label": "Indice di salute mentale (SF-36), persone di 14 anni e più",
+  "valore": 68.4,
+  "unita": "punteggio 0-100",
+  "anno": 2024,
+  "dettaglio": "Più alto tra i 14-19enni (71,8).",
+  "fonte": "Istat, Giornata mondiale della salute mentale 2025",
+  "url": "https://www.istat.it/infografiche/giornata-mondiale-della-salute-mentale/"
+ },
+ {
+  "id": "psicologi_albo",
+  "label": "Psicologi iscritti all’Albo nazionale",
+  "valore": 141776,
+  "unita": "persone",
+  "anno": 2025,
+  "dettaglio": "Il 51,8% è abilitato anche alla psicoterapia.",
+  "fonte": "Istat, Giornata mondiale della salute mentale 2025",
+  "url": "https://www.istat.it/infografiche/giornata-mondiale-della-salute-mentale/"
+ },
+ {
+  "id": "psichiatri",
+  "label": "Medici specialisti in attività in specialità psichiatriche",
+  "valore": 12518,
+  "unita": "persone",
+  "anno": 2023,
+  "dettaglio": "Il 56,5% sono donne.",
+  "fonte": "Istat, Giornata mondiale della salute mentale 2025",
+  "url": "https://www.istat.it/infografiche/giornata-mondiale-della-salute-mentale/"
+ },
+ {
+  "id": "degenza_media",
+  "label": "Degenza media in ricovero ordinario per disturbi psichici",
+  "valore": 14.2,
+  "unita": "giorni",
+  "anno": 2021,
+  "dettaglio": "Più lunga per schizofrenia e disturbi correlati (16,2).",
+  "fonte": "Istat, Giornata mondiale della salute mentale 2025",
+  "url": "https://www.istat.it/infografiche/giornata-mondiale-della-salute-mentale/"
+ },
+ {
+  "id": "dimissioni",
+  "label": "Dimissioni ospedaliere per disturbi psichici",
+  "valore": 191119,
+  "unita": "dimissioni",
+  "anno": 2023,
+  "dettaglio": "In crescita del 10% rispetto al 2021.",
+  "fonte": "Istat, Giornata mondiale della salute mentale 2025",
+  "url": "https://www.istat.it/infografiche/giornata-mondiale-della-salute-mentale/"
+ },
+ {
+  "id": "decessi_psichici",
+  "label": "Decessi per disturbi psichici",
+  "valore": 28017,
+  "unita": "decessi",
+  "anno": 2022,
+  "dettaglio": "Tasso per 10.000 residenti: 6,23 le donne, 3,18 gli uomini.",
+  "fonte": "Istat, Giornata mondiale della salute mentale 2025",
+  "url": "https://www.istat.it/infografiche/giornata-mondiale-della-salute-mentale/"
+ },
+ {
+  "id": "decessi_suicidio",
+  "label": "Decessi per suicidio",
+  "valore": 3874,
+  "unita": "decessi",
+  "anno": 2022,
+  "dettaglio": "Il 13,6% ha tra 15 e 34 anni. Tra chi aveva un disagio mentale diagnosticato, il 64,8% soffriva di un disturbo depressivo.",
+  "fonte": "Istat, Giornata mondiale della salute mentale 2025",
+  "url": "https://www.istat.it/infografiche/giornata-mondiale-della-salute-mentale/"
+ }
+]

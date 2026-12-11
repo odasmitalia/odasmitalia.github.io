@@ -1,0 +1,31 @@
+[
+ {
+  "geo": "EU27_2020",
+  "nome": "Unione europea (UE27)",
+  "year": 2011,
+  "sex": "T",
+  "value": 12.4
+ },
+ {
+  "geo": "EU27_2020",
+  "nome": "Unione europea (UE27)",
+  "year": 2021,
+  "sex": "T",
+  "value": 10.24
+ },
+ {
+  "geo": "EU27_2020",
+  "nome": "Unione europea (UE27)",
+  "year": 2022,
+  "sex": "T",
+  "value": 10.6
+ },
+ {
+  "geo": "IT",
+  "nome": "Italia",
+  "year": 2021,
+  "sex": "T",
+  "value": 5.9,
+  "nota": "da verificare su hlth_cd_asdr2 (anno ricavato dalla news Eurostat 2024)"
+ }
+]

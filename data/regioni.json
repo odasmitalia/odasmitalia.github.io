@@ -1,0 +1,122 @@
+[
+ {
+  "nome": "Piemonte",
+  "suicidi": 9.1,
+  "utenti": null,
+  "pop": null
+ },
+ {
+  "nome": "Valle d’Aosta",
+  "suicidi": 12.1,
+  "utenti": null,
+  "pop": null
+ },
+ {
+  "nome": "Lombardia",
+  "suicidi": 6.6,
+  "utenti": null,
+  "pop": null
+ },
+ {
+  "nome": "Trentino-Alto Adige",
+  "suicidi": 8.8,
+  "utenti": null,
+  "pop": null
+ },
+ {
+  "nome": "Veneto",
+  "suicidi": 7.3,
+  "utenti": null,
+  "pop": null
+ },
+ {
+  "nome": "Friuli-Venezia Giulia",
+  "suicidi": 9.7,
+  "utenti": null,
+  "pop": null
+ },
+ {
+  "nome": "Liguria",
+  "suicidi": 6.2,
+  "utenti": 325.9,
+  "pop": null
+ },
+ {
+  "nome": "Emilia-Romagna",
+  "suicidi": 8.0,
+  "utenti": null,
+  "pop": null
+ },
+ {
+  "nome": "Toscana",
+  "suicidi": 7.7,
+  "utenti": null,
+  "pop": null
+ },
+ {
+  "nome": "Umbria",
+  "suicidi": 9.1,
+  "utenti": null,
+  "pop": null
+ },
+ {
+  "nome": "Marche",
+  "suicidi": 6.4,
+  "utenti": 108.5,
+  "pop": null
+ },
+ {
+  "nome": "Lazio",
+  "suicidi": 5.6,
+  "utenti": null,
+  "pop": null
+ },
+ {
+  "nome": "Abruzzo",
+  "suicidi": 7.5,
+  "utenti": null,
+  "pop": null
+ },
+ {
+  "nome": "Molise",
+  "suicidi": 4.4,
+  "utenti": null,
+  "pop": null
+ },
+ {
+  "nome": "Campania",
+  "suicidi": 3.3,
+  "utenti": null,
+  "pop": null
+ },
+ {
+  "nome": "Puglia",
+  "suicidi": 4.6,
+  "utenti": null,
+  "pop": null
+ },
+ {
+  "nome": "Basilicata",
+  "suicidi": 5.9,
+  "utenti": null,
+  "pop": null
+ },
+ {
+  "nome": "Calabria",
+  "suicidi": 4.9,
+  "utenti": null,
+  "pop": null
+ },
+ {
+  "nome": "Sicilia",
+  "suicidi": 5.2,
+  "utenti": null,
+  "pop": null
+ },
+ {
+  "nome": "Sardegna",
+  "suicidi": 9.9,
+  "utenti": null,
+  "pop": null
+ }
+]

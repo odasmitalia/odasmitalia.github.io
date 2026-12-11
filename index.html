@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ODASM Italia: osservatorio dei dati aperti sulla salute mentale</title>
+<meta name="description" content="Mappe e confronti open data su salute mentale in Italia: province, regioni, Europa e OMS, con servizi, giovani e associazioni.">
+<meta property="og:title" content="ODASM Italia">
+<meta property="og:description" content="Osservatorio dei dati aperti sulla salute mentale, dalla provincia di Parma a tutta l’Italia.">
+<script defer src="https://cloud.umami.is/script.js" data-website-id="INSERISCI-ID-UMAMI" data-domains="odasm.it,www.odasm.it,parma.odasm.it" data-do-not-track="true"></script>
+<style>
+:root{--ink:#000;--mut:#555a62;--line:#dfe2e6;--acc:#0b5fff;--c1:#e6efff;--c2:#b6cdff;--c3:#7ea6ff;--c4:#3d78ff;--c5:#0a3cae;--na:#eef0f2;--hd:"Courier New",Courier,monospace}
+*{box-sizing:border-box}html{scroll-padding-top:4.5rem}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--acc)}code{font-family:var(--hd);font-size:.9em}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:.5rem;z-index:9}
+header{border-bottom:2px solid var(--ink);position:sticky;top:0;background:#fff;z-index:5}
+.top{max-width:1100px;margin:auto;padding:.6rem 1rem;display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.brand{font:700 1.15rem var(--hd);color:var(--ink);text-decoration:none}
+nav{display:flex;gap:.2rem;flex-wrap:wrap}
+nav a{padding:.35rem .75rem;text-decoration:none;color:var(--mut);font-size:.92rem;border-bottom:2px solid transparent}
+nav a[aria-current=page]{color:var(--ink);border-color:var(--acc);font-weight:600}
+main{max-width:1100px;margin:auto;padding:1.5rem 1rem 4rem}
+h1{font:700 clamp(2rem,6vw,3.4rem)/1.05 var(--hd);margin:.6rem 0 1rem;letter-spacing:-.03em}
+h2{font:700 1.45rem var(--hd);margin:2.2rem 0 .5rem}h3{margin:.2rem 0}
+.lead{color:var(--mut);max-width:64ch;font-size:1.08rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin:1.5rem 0}
+.go{border-top:3px solid var(--ink);padding:.8rem 0;text-decoration:none;color:inherit}
+.go:hover{border-color:var(--acc)}.go b{display:block;font:700 1.1rem var(--hd)}.go span{color:var(--mut);font-size:.93rem}
+.ctl{display:flex;gap:.6rem;flex-wrap:wrap;margin:1rem 0}
+select,button{font:inherit;padding:.4rem .8rem;border:1.5px solid var(--ink);background:#fff;border-radius:6px;min-height:42px;cursor:pointer}
+button:hover,select:hover{background:var(--c1)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.mw{display:grid;gap:1.5rem;grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+@media(max-width:760px){.mw{grid-template-columns:1fr}}
+svg.m{width:100%;height:auto;max-height:72vh}
+svg.m path{stroke:#fff;stroke-width:1;vector-effect:non-scaling-stroke;cursor:pointer}
+svg.m path:hover,svg.m path:focus{stroke:var(--ink);stroke-width:2.5}
+.na{fill:var(--na)}.k1{fill:var(--c1)}.k2{fill:var(--c2)}.k3{fill:var(--c3)}.k4{fill:var(--c4)}.k5{fill:var(--c5)}
+.leg{display:flex;gap:.7rem;flex-wrap:wrap;font-size:.82rem;margin:.6rem 0}
+.leg i{display:inline-block;width:1rem;height:1rem;vertical-align:-3px;margin-right:.25rem}
+.panel{border-left:3px solid var(--acc);padding-left:1rem}.panel p{margin:.3rem 0}
+.nd{color:var(--mut);border:1.5px dashed var(--line);padding:1rem;margin:.5rem 0}
+.row{display:grid;grid-template-columns:8.5rem 1fr 3.4rem;gap:.6rem;align-items:center;font-size:.9rem;margin:.2rem 0}
+.row i{display:block;height:.9rem;background:#c4c8ce}.row.it i{background:var(--acc)}.row.eu i{background:var(--ink)}
+.row b{font:600 .85rem var(--hd);text-align:right}
+.warn{background:#fff7dd;border-left:4px solid #d4a200;padding:.8rem 1rem;font-size:.92rem;max-width:70ch}
+table{border-collapse:collapse;font-size:.85rem;margin-top:.5rem}td,th{border-bottom:1px solid var(--line);padding:.25rem .8rem .25rem 0;text-align:left}
+ul.l{padding-left:1.1rem}ul.l li{margin:.3rem 0}
+pre{background:#f6f7f8;padding:1rem;overflow-x:auto;font-size:.8rem}
+footer{border-top:2px solid var(--ink);padding:1.5rem 1rem;color:var(--mut);font-size:.85rem;text-align:center}
+@media(prefers-reduced-motion:no-preference){svg.m path{transition:fill .25s}}
+.num{border-top:3px solid var(--ink);padding:.8rem 0}.num b{display:block;font:700 2rem/1.1 var(--hd)}.num span{display:block;margin:.2rem 0}.num small{color:var(--mut)}
+main,footer{position:relative;z-index:1}@media print{#net{display:none}}
+.brand{display:flex;align-items:center;gap:.6rem}.brand img{height:40px;width:auto;display:block}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:url(assets/logo-odasm.png) center/min(72vmin,640px) no-repeat;opacity:.13}
+@media print{body::before{display:none}}
+</style>
+<link rel="icon" type="image/png" href="assets/logo-odasm-sm.png">
+<meta property="og:image" content="https://odasm.it/assets/logo-odasm.png">
+</head>
+<body>
+<a class="skip" href="#cont">Vai al contenuto</a>
+<header><div class="top"><a class="brand" href="#panorama"><img src="assets/logo-odasm-sm.png" alt="" width="40" height="40"><span>ODASM Italia</span></a>
+<nav aria-label="Principale"><a href="#panorama">Panorama</a><a href="#mappa">Mappa</a><a href="#confronti">Confronti</a><a href="#criticita">Criticità</a><a href="#comunita">Comunità</a><a href="stigma.html">Stigma tecnologico</a><a href="parma.html">Parma, caso pilota</a><a href="odasmia.html">Odasmia</a><a href="#metodo">Metodo</a></nav></div></header>
+<main id="cont">
+<noscript><p class="warn">Il sito richiede JavaScript per mostrare mappe e grafici.</p></noscript>
+
+<section id="panorama">
+<h1>La salute mentale in Italia, territorio per territorio</h1>
+<p class="lead">ODASM nasce a Parma e cresce: qui i dati aperti su province, regioni e Italia si leggono accanto a quelli europei e dell’OMS, insieme ai servizi, ai giovani e alle associazioni che fanno rete.</p>
+<div class="grid">
+<a class="go" href="#mappa"><b>Mappa</b><span>Italia, regioni e province, un indicatore alla volta.</span></a>
+<a class="go" href="#confronti"><b>Confronti</b><span>L’Italia accanto ai paesi europei, con Eurostat e OMS.</span></a>
+<a class="go" href="#criticita"><b>Criticità</b><span>Servizi, giovani e uso dei social, con i limiti dei dati.</span></a>
+<a class="go" href="stigma.html"><b>Stigma tecnologico</b><span>Dati assenti, categorie che marchiano, ritardi e contraddizioni.</span></a>
+<a class="go" href="odasmia.html"><b>Odasmia</b><span>La città dei dati: un blocco per regione e categoria, con Odetta e i suoi gatti.</span></a>
+<a class="go" href="parma.html"><b>Parma, caso pilota</b><span>L’osservatorio locale e i dati 2024 della provincia.</span></a>
+<a class="go" href="#comunita"><b>Comunità</b><span>Progetto Itaca, Club Itaca e le altre realtà del territorio.</span></a>
+</div>
+<h2>L’Italia in numeri</h2>
+<div class="grid" id="naz"></div>
+<h2>Stato dei dati</h2>
+<p class="lead">Questi file vengono letti dalla cartella <code>data/</code>. Dove manca un file, la pagina lo dice e non inventa numeri.</p>
+<ul class="l" id="stato"></ul>
+</section>
+
+<section id="mappa" hidden>
+<h1>Mappa interattiva</h1>
+<div class="ctl"><select id="sInd" aria-label="Indicatore"></select><select id="sAnno" aria-label="Anno"></select><button id="mback" hidden>Torna all’Italia</button><button id="mcsv">Scarica CSV</button></div>
+<div class="mw"><div><div id="map"></div><div class="leg" id="mleg"></div></div>
+<div><div class="panel" id="minfo"><p>Passa o tocca un territorio. Su una regione, premi per vedere le province.</p></div>
+<details><summary>Tabella dei valori</summary><table id="mtab"></table></details></div></div>
+<p class="warn">Come leggere la mappa: i tassi grezzi dipendono dall’età della popolazione, nelle province piccole i numeri sono pochi e le regioni registrano i dati in modi diversi. Confronta con prudenza.</p>
+</section>
+
+<section id="confronti" hidden>
+<h1>Italia, Europa e OMS</h1>
+<div class="ctl"><select id="cSrc" aria-label="Fonte"><option value="eu">Eurostat, tasso standardizzato</option><option value="who">OMS, stime</option><option value="ihme">IHME GBD, stime fino al 2017</option></select><select id="cYear" aria-label="Anno"></select><select id="cSex" aria-label="Sesso" hidden></select><button id="ccsv">Scarica CSV</button></div>
+<div id="confbox"></div>
+<p class="warn">Eurostat usa dati nazionali sulle cause di morte, OMS e IHME usano stime modellate: per lo stesso paese i valori possono differire, per questo le due fonti non si mostrano mai insieme. Nei paesi piccoli bastano pochi casi per cambiare la posizione in classifica.</p>
+</section>
+
+<section id="criticita" hidden>
+<h1>Criticità a confronto</h1>
+<h2>Bisogno e accesso ai servizi</h2>
+<p class="lead">Ogni cerchio è una regione: tasso di suicidi e utenti dei servizi di salute mentale per 10.000 adulti.</p>
+<div id="scat"></div>
+<h2>Giovani e social media</h2>
+<div class="ctl"><select id="hSex" aria-label="Sesso"></select><select id="hEta" aria-label="Età"></select></div>
+<div id="hbox"></div>
+<h2>Benessere mentale degli studenti in Europa</h2>
+<div class="ctl"><select id="eSex" aria-label="Sesso"></select></div>
+<div id="ebox"></div>
+<h2>Cosa dicono i dati e cosa no</h2>
+<p class="warn">Le associazioni tra aree non spiegano i singoli casi. Il rapporto tra social media e benessere mostra una compresenza, non una causa. Le indagini HBSC ed ESPAD hanno età e metodi diversi e non vanno sovrapposte. Se i dati dei servizi sono incompleti, la regione resta senza valore.</p>
+<p>In emergenza chiama il 112. I numeri di ascolto vanno inseriti e verificati prima della pubblicazione.</p>
+</section>
+
+<section id="comunita" hidden>
+<h1>Comunità, associazioni e iniziative</h1>
+<div class="ctl"><select id="cTipo" aria-label="Tipo"></select><a id="segnala" href="mailto:INSERISCI-EMAIL?subject=Segnalazione%20ODASM%20Italia">Segnala un errore o un’associazione</a></div>
+<div class="mw"><div id="cmap"></div><ul class="l" id="clist"></ul></div>
+<p class="warn">La mappa mostra dove ci sono sedi, non la qualità o la copertura del servizio.</p>
+</section>
+
+<section id="metodo" hidden>
+<h1>Metodo, fonti e limiti</h1>
+<ul class="l">
+<li><a href="https://www.istat.it/classificazione/confini-delle-unita-amministrative-a-fini-statistici/" rel="noopener">ISTAT, confini amministrativi</a> (convertire in GeoJSON WGS84, regioni e province in file separati).</li>
+<li><a href="https://www.istat.it/infografiche/giornata-mondiale-della-salute-mentale/" rel="noopener">Istat, Giornata mondiale della salute mentale 2025</a> (dati nazionali, licenza CC BY: citare la fonte).</li>
+<li>Ministero della Salute, rapporto SISM sulla salute mentale (dati regionali).</li>
+<li>Eurostat, dataset <code>hlth_cd_asdr2</code> (tassi standardizzati per età).</li>
+<li>IHME, Global Burden of Disease 2019, tassi standardizzati per età (ripubblicati da Our World in Data), fino al 2017.</li>
+<li><a href="https://www.who.int/data/gho/data/themes/mental-health/suicide-rates" rel="noopener">OMS, Global Health Observatory</a>.</li>
+<li><a href="https://www.epicentro.iss.it/hbsc/indagine-2022-nazionali" rel="noopener">ISS, indagine HBSC 2022</a>.</li>
+<li><a href="https://www.euda.europa.eu/publications/data-factsheets/espad-2024-key-findings_it" rel="noopener">EUDA, ESPAD 2024</a>.</li>
+</ul>
+<h2>Formato dei file in data/</h2>
+<pre>geo/regioni.geojson   proprietà COD_REG, DEN_REG
+geo/province.geojson  proprietà COD_PROV, COD_REG, DEN_UTS
+indicators.json  [{"id":"","label":"","unita":"","fonte":"","livello_minimo":"regione"}]
+values.json      [{"indicator_id":"","territory_code":"","anno":2023,"valore":null}]
+eurostat.json    [{"geo":"IT","nome":"Italia","year":2022,"sex":"T","value":null}]
+who.json         [{"geo":"IT","nome":"Italia","year":2021,"sex":"T","value":null}]
+ihme.json        [{"geo":"IT","nome":"Italia","year":2017,"sex":"M","value":7.73}]
+regioni.json     [{"nome":"","suicidi":null,"utenti":null,"pop":null}]
+hbsc.json        [{"regione":"","sesso":"F","eta":13,"valore":null}]
+espad.json       [{"geo":"IT","nome":"Italia","sex":"F","value":null}]
+nazionale.json    [{"id":"","label":"","valore":null,"unita":"","anno":2024,"dettaglio":"","fonte":"","url":""}]
+associazioni.json [{"nome":"","tipo":"","citta":"","sito":"","lat":null,"lon":null,"verificato":"no"}]</pre>
+<h2>Limiti</h2>
+<ul class="l"><li>Valori mancanti restano vuoti e appaiono come dato non disponibile.</li><li>Confronti tra aree sono correlazioni ecologiche, non spiegazioni dei casi individuali.</li><li>Per provare il sito in locale serve un server (per esempio <code>python3 -m http.server</code>), perché il browser blocca la lettura dei file da <code>file://</code>.</li><li>Prima di pubblicare, imposta in cima al file il <code>data-website-id</code> e il dominio di Umami.</li></ul>
+</section>
+</main>
+<footer>ODASM Italia, dati aperti sulla salute mentale. Licenza dei contenuti: da definire.</footer>
+
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const track=(n,p)=>{try{window.umami&&umami.track(n,p)}catch(e){}};
+const load=async f=>{try{const r=await fetch("data/"+f);if(!r.ok)throw 0;return await r.json()}catch(e){return null}};
+const fmt=(v,d=1)=>v==null?"n.d.":(+v).toLocaleString("it-IT",{maximumFractionDigits:d});
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const opts=(sel,arr,cur)=>{sel.innerHTML=arr.map(a=>`<option value="${esc(a.v)}"${a.v==cur?" selected":""}>${esc(a.t)}</option>`).join("")};
+const nd=f=>`<p class="nd">Carica <code>data/${f}</code> per vedere questo grafico (formato nella pagina Metodo).</p>`;
+const csv=(name,rows)=>{if(!rows.length)return;const k=Object.keys(rows[0]);const t=[k.join(";"),...rows.map(r=>k.map(c=>JSON.stringify(r[c]??"")).join(";"))].join("\n");const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([t],{type:"text/csv"}));a.download=name;a.click();track("csv_download",{file:name})};
+const cls=(v,br)=>v==null?"na":"k"+(1+br.filter(b=>v>b).length);
+const breaks=a=>{const s=a.filter(v=>v!=null).sort((x,y)=>x-y);return s.length?[.2,.4,.6,.8].map(q=>s[Math.floor(q*(s.length-1))]):[]};
+const bars=(box,rows)=>{const mx=Math.max(1e-9,...rows.map(r=>r.v??0));box.innerHTML=rows.length?rows.map(r=>`<div class="row ${r.c||""}"><span>${esc(r.n)}</span><i style="width:${(r.v??0)/mx*100}%"></i><b>${fmt(r.v)}</b></div>`).join(""):'<p class="nd">Nessun dato per questa selezione.</p>'};
+const desc=(a,b)=>(b.valore??b.value??-1)-(a.valore??a.value??-1);
+
+function proj(feats){let b=[1e9,1e9,-1e9,-1e9];const walk=(c,f)=>Array.isArray(c[0])?c.forEach(x=>walk(x,f)):f(c);
+feats.forEach(f=>walk(f.geometry.coordinates,p=>{b=[Math.min(b[0],p[0]),Math.min(b[1],p[1]),Math.max(b[2],p[0]),Math.max(b[3],p[1])]}));
+const k=Math.cos((b[1]+b[3])/2*Math.PI/180);return{P:p=>[(p[0]-b[0])*k,b[3]-p[1]],W:((b[2]-b[0])*k).toFixed(3),H:(b[3]-b[1]).toFixed(3)}}
+function path(g,P){const ring=r=>"M"+r.map(p=>P(p).map(n=>n.toFixed(3)).join(",")).join("L")+"Z";
+return(g.type==="Polygon"?[g.coordinates]:g.coordinates).map(pl=>pl.map(ring).join("")).join("")}
+
+const VIEWS=["panorama","mappa","confronti","criticita","comunita","metodo"];
+function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):"panorama";
+$$("main>section").forEach(x=>x.hidden=x.id!==v);$$("nav a").forEach(a=>a.setAttribute("aria-current",a.hash==="#"+v?"page":"false"));
+document.title=(v==="panorama"?"":v[0].toUpperCase()+v.slice(1)+" | ")+"ODASM Italia";track("view",{page:v});scrollTo(0,0)}
+addEventListener("hashchange",route);route();
+
+const FILES=["geo/regioni.geojson","geo/province.geojson","indicators.json","values.json","eurostat.json","who.json","ihme.json","regioni.json","hbsc.json","espad.json","associazioni.json","nazionale.json","parma.json"],D={};
+(async()=>{await Promise.all(FILES.map(async f=>D[f]=await load(f)));
+$("#stato").innerHTML=FILES.map(f=>`<li>${D[f]?"Trovato":"Mancante"}: <code>data/${f}</code></li>`).join("");
+initNaz();initMap();initConf();initCrit();initCom()})();
+function initNaz(){const n=D["nazionale.json"],b=$("#naz");if(!n||!n.length){b.innerHTML=nd("nazionale.json");return}
+b.innerHTML=n.map(x=>`<div class="num"><b>${fmt(x.valore,2)}</b><span>${esc(x.label)}</span><small>${esc(x.unita||"")}, ${esc(x.anno)}. ${esc(x.dettaglio||"")} <a href="${esc(x.url)}" rel="noopener">Fonte: Istat</a></small></div>`).join("")}
+
+function initMap(){
+const reg=D["geo/regioni.geojson"],prov=D["geo/province.geojson"],ind=D["indicators.json"]||[],vals=D["values.json"]||[],box=$("#map");
+if(!reg){box.innerHTML=nd("geo/regioni.geojson");return}
+const S={ind:ind[0]?.id,anno:null,reg:null},selI=$("#sInd"),selA=$("#sAnno");
+opts(selI,ind.map(i=>({v:i.id,t:i.label})),S.ind);
+const setY=()=>{const y=[...new Set(vals.filter(v=>v.indicator_id===S.ind).map(v=>v.anno))].sort();S.anno=y.at(-1)??null;opts(selA,y.map(a=>({v:a,t:a})),S.anno)};
+const draw=()=>{
+const I=ind.find(i=>i.id===S.ind)||{},prv=S.reg&&prov?prov.features.filter(f=>String(f.properties.COD_REG)===S.reg):null,isP=!!prv,feats=prv||reg.features;
+const code=f=>String(isP?f.properties.COD_PROV:f.properties.COD_REG),name=f=>isP?f.properties.DEN_UTS:f.properties.DEN_REG;
+const val=c=>{const r=vals.find(v=>v.indicator_id===S.ind&&v.anno==S.anno&&String(v.territory_code)===c);return r?r.valore:null};
+const noL=isP&&I.livello_minimo==="regione";
+const rows=feats.map(f=>({codice:code(f),territorio:name(f),anno:S.anno,valore:noL?null:val(code(f))}));
+const br=breaks(rows.map(r=>r.valore)),{P,W,H}=proj(feats);
+box.innerHTML=`<svg class="m" viewBox="0 0 ${W} ${H}" role="group" aria-label="Mappa ${isP?"delle province":"delle regioni"}">`+feats.map((f,i)=>`<path d="${path(f.geometry,P)}" class="${cls(rows[i].valore,br)}" tabindex="0" role="button" data-i="${i}" aria-label="${esc(rows[i].territorio)}: ${fmt(rows[i].valore)}"${isP&&String(f.properties.COD_PROV)==="34"?' style="stroke:#000;stroke-width:3"':""}/>`).join("")+"</svg>";
+const info=i=>{const r=rows[i],v=rows.map(x=>x.valore).filter(x=>x!=null),m=v.length?v.reduce((a,b)=>a+b,0)/v.length:null;
+$("#minfo").innerHTML=`<h3>${esc(r.territorio)}</h3><p><b>${fmt(r.valore)}</b> ${esc(I.unita||"")} <small>(${r.anno??"anno n.d."})</small></p><p>Media dei territori mostrati: ${fmt(m)}</p><p><small>Fonte: ${esc(I.fonte||"n.d.")}</small></p>${noL?"<p>Disponibile solo a livello regionale.</p>":""}${isP&&feats[i].properties.COD_PROV==34?'<p><a href="parma.html">Parma, caso pilota</a></p>':""}`};
+$$("path",box).forEach(p=>{const i=+p.dataset.i;p.onmouseenter=p.onfocus=()=>info(i);
+p.onclick=()=>{if(!isP&&prov){S.reg=code(feats[i]);track("drilldown",{reg:S.reg});draw()}};
+p.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();p.onclick()}}});
+const L=br.length?[`fino a ${fmt(br[0])}`,`${fmt(br[0])} a ${fmt(br[1])}`,`${fmt(br[1])} a ${fmt(br[2])}`,`${fmt(br[2])} a ${fmt(br[3])}`,`oltre ${fmt(br[3])}`]:[];
+$("#mleg").innerHTML=L.map((t,k)=>`<span><i class="k${k+1}" style="background:var(--c${k+1})"></i>${t}</span>`).join("")+'<span><i style="background:var(--na)"></i>dato non disponibile</span>';
+$("#mtab").innerHTML="<tr><th>Territorio<th>Valore</tr>"+[...rows].sort(desc).map(r=>`<tr><td>${esc(r.territorio)}<td>${fmt(r.valore)}</tr>`).join("");
+$("#mback").hidden=!isP;$("#mcsv").onclick=()=>csv("odasm_mappa.csv",rows)};
+selI.onchange=()=>{S.ind=selI.value;S.reg=null;setY();track("indicator_change",{ind:S.ind});draw()};
+selA.onchange=()=>{S.anno=selA.value;track("year_change",{anno:S.anno});draw()};
+$("#mback").onclick=()=>{S.reg=null;draw()};setY();draw()}
+
+function initConf(){
+const box=$("#confbox"),src=$("#cSrc"),yr=$("#cYear"),sx=$("#cSex");let cur=[];
+const render=()=>{const d=D[({eu:"eurostat.json",who:"who.json",ihme:"ihme.json"})[src.value]];
+if(!d){box.innerHTML=nd(({eu:"eurostat.json",who:"who.json",ihme:"ihme.json"})[src.value]);yr.innerHTML=sx.innerHTML="";sx.hidden=true;return}
+const years=[...new Set(d.map(r=>r.year))].sort(),sexes=[...new Set(d.map(r=>r.sex).filter(Boolean))];
+if(yr.dataset.s!==src.value){opts(yr,years.map(y=>({v:y,t:y})),years.at(-1));opts(sx,sexes.map(s=>({v:s,t:s})));yr.dataset.s=src.value}
+sx.hidden=!sexes.length;
+cur=d.filter(r=>r.year==yr.value&&(!sexes.length||r.sex==sx.value)).sort(desc);
+bars(box,cur.map(r=>({n:r.nome||r.geo,v:r.value,c:/^IT/.test(r.geo)?"it":/^EU/.test(r.geo)?"eu":""})))};
+src.onchange=()=>{track("source_toggle",{s:src.value});render()};
+yr.onchange=()=>{track("year_range_change",{y:yr.value});render()};sx.onchange=render;
+$("#ccsv").onclick=()=>csv("odasm_confronti.csv",cur);render()}
+
+function initCrit(){
+const r=D["regioni.json"],sc=$("#scat");
+if(!r)sc.innerHTML=nd("regioni.json");else{
+const R=r.filter(x=>x.utenti!=null&&x.suicidi!=null),mp=Math.max(1,...R.map(x=>x.pop||0));
+if(!R.length)sc.innerHTML='<p class="nd">Nessuna regione ha entrambi i valori: il grafico resta vuoto.</p>';else{
+const W=600,H=380,m=50,mx=Math.max(...R.map(x=>x.utenti))*1.1,my=Math.max(...R.map(x=>x.suicidi))*1.1,X=v=>m+v/mx*(W-m-10),Y=v=>H-m-v/my*(H-m-10);
+sc.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Grafico a dispersione dei suicidi contro gli utenti dei servizi, per regione" style="width:100%;height:auto;max-width:720px"><path d="M${m} 10V${H-m}H${W-10}" fill="none" stroke="#000"/>`+R.map(x=>`<circle cx="${X(x.utenti)}" cy="${Y(x.suicidi)}" r="${4+8*Math.sqrt((x.pop||0)/mp)}" fill="#0b5fff" fill-opacity=".5" stroke="#0b5fff"><title>${esc(x.nome)}: utenti ${fmt(x.utenti)}, suicidi ${fmt(x.suicidi)}</title></circle>`).join("")+`<text x="${W/2}" y="${H-10}" text-anchor="middle" font-size="12">Utenti dei servizi per 10.000 adulti</text><text transform="rotate(-90)" x="${-H/2}" y="14" text-anchor="middle" font-size="12">Suicidi per 100.000</text></svg>`}}
+const h=D["hbsc.json"],hb=$("#hbox"),hs=$("#hSex"),he=$("#hEta");
+if(!h)hb.innerHTML=nd("hbsc.json");else{opts(hs,[...new Set(h.map(x=>x.sesso))].map(v=>({v,t:v})));opts(he,[...new Set(h.map(x=>x.eta))].sort().map(v=>({v,t:v+" anni"})));
+const f=()=>{bars(hb,h.filter(x=>x.sesso==hs.value&&x.eta==he.value).sort(desc).map(x=>({n:x.regione,v:x.valore})));track("filter_age",{eta:he.value})};hs.onchange=he.onchange=f;f()}
+const e=D["espad.json"],eb=$("#ebox"),es=$("#eSex");
+if(!e)eb.innerHTML=nd("espad.json");else{opts(es,[...new Set(e.map(x=>x.sex))].map(v=>({v,t:v})));
+const f=()=>{bars(eb,e.filter(x=>x.sex==es.value).sort(desc).map(x=>({n:x.nome||x.geo,v:x.value,c:/^IT/.test(x.geo)?"it":""})));track("filter_sex",{s:es.value})};es.onchange=f;f()}}
+
+function initCom(){
+const A=D["associazioni.json"],reg=D["geo/regioni.geojson"],box=$("#cmap"),list=$("#clist"),sel=$("#cTipo");
+$("#segnala").onclick=()=>track("report_error_click");
+if(!A){list.innerHTML=nd("associazioni.json");return}
+opts(sel,[{v:"",t:"Tutti i tipi"},...[...new Set(A.map(a=>a.tipo))].map(t=>({v:t,t}))],"");
+const draw=()=>{const L=A.filter(a=>!sel.value||a.tipo===sel.value);
+list.innerHTML=L.map(a=>`<li><b>${esc(a.nome)}</b>, ${esc(a.citta)} <small>(${esc(a.tipo)}${a.verificato==="si"?"":", da verificare"})</small>${a.sito?` <a href="${esc(a.sito)}" rel="noopener" data-n="${esc(a.nome)}">sito</a>`:""}</li>`).join("");
+$$("a[data-n]",list).forEach(a=>a.onclick=()=>track("association_open",{n:a.dataset.n}));
+if(reg){const{P,W,H}=proj(reg.features);box.innerHTML=`<svg class="m" viewBox="0 0 ${W} ${H}" role="img" aria-label="Sedi sulla mappa d’Italia">`+reg.features.map(f=>`<path d="${path(f.geometry,P)}" class="na" style="cursor:default"/>`).join("")+L.filter(a=>a.lat!=null&&a.lon!=null).map(a=>{const[x,y]=P([a.lon,a.lat]);return`<circle cx="${x}" cy="${y}" r=".1" fill="#0b5fff"><title>${esc(a.nome)}</title></circle>`}).join("")+"</svg>"}};
+sel.onchange=()=>{track("filter_type",{t:sel.value});draw()};draw()}
+</script>
+<script defer src="net.js"></script>
+</body>
+</html>

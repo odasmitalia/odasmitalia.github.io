@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parma, caso pilota | ODASM Italia</title>
+<meta name="description" content="La provincia di Parma come caso pilota dell’osservatorio nazionale: dati locali 2024 sui servizi di salute mentale, suicidi e apertura dei dati.">
+<script defer src="https://cloud.umami.is/script.js" data-website-id="INSERISCI-ID-UMAMI" data-domains="odasm.it,www.odasm.it,parma.odasm.it" data-do-not-track="true"></script>
+<style>
+:root{--ink:#000;--mut:#555a62;--line:#dfe2e6;--acc:#0b5fff;--hd:"Courier New",Courier,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--acc)}
+header{border-bottom:2px solid var(--ink);position:sticky;top:0;background:#fff;z-index:5}
+.top{max-width:860px;margin:auto;padding:.6rem 1rem;display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.brand{font:700 1.15rem var(--hd);color:var(--ink);text-decoration:none}
+nav{display:flex;gap:.2rem;flex-wrap:wrap}nav a{padding:.35rem .7rem;text-decoration:none;color:var(--mut);font-size:.92rem;border-bottom:2px solid transparent}
+nav a[aria-current=page]{color:var(--ink);border-color:var(--acc);font-weight:600}
+main{max-width:860px;margin:auto;padding:1.5rem 1rem 4rem}
+h1{font:700 clamp(1.9rem,6vw,3rem)/1.08 var(--hd);margin:.6rem 0 1rem;letter-spacing:-.03em}
+h3{font:700 1.1rem var(--hd);margin:1.6rem 0 .3rem}h2{font:700 1.4rem var(--hd);margin:2.4rem 0 .5rem;border-top:2px solid var(--ink);padding-top:.8rem}
+.lead{color:var(--mut);font-size:1.1rem;max-width:62ch}
+.case{border-left:4px solid var(--acc);background:#f4f7ff;padding:.8rem 1rem;margin:1rem 0}
+.case b{font:700 1.6rem var(--hd)}
+.warn{background:#fff7dd;border-left:4px solid #d4a200;padding:.8rem 1rem;font-size:.92rem}
+.tw{overflow-x:auto}table{border-collapse:collapse;font-size:.88rem;min-width:560px;width:100%}
+td,th{border-bottom:1px solid var(--line);padding:.4rem .8rem .4rem 0;text-align:left;vertical-align:top}th{font-weight:700;border-bottom:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:12rem 1fr 3.4rem;gap:.6rem;align-items:center;font-size:.9rem;margin:.25rem 0}
+@media(max-width:560px){.row{grid-template-columns:7rem 1fr 3rem}}
+.row i{display:block;height:.9rem;background:#c4c8ce}.row.s i{background:var(--acc)}.row b{font:600 .85rem var(--hd);text-align:right}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+footer{border-top:2px solid var(--ink);padding:1.5rem 1rem;color:var(--mut);font-size:.85rem;text-align:center}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin:1.2rem 0}.num{border-top:3px solid var(--ink);padding:.7rem 0}.num b{display:block;font:700 1.9rem/1.1 var(--hd)}.num span{display:block}.num small{color:var(--mut)}.btn{display:inline-block;border:1.5px solid var(--ink);padding:.5rem 1rem;border-radius:6px;text-decoration:none;color:var(--ink);margin:.3rem .5rem .3rem 0}.btn:hover{background:#e6efff}main,footer{position:relative;z-index:1}@media print{#net{display:none}}
+.brand{display:flex;align-items:center;gap:.6rem}.brand img{height:40px;width:auto;display:block}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:url(assets/logo-odasm.png) center/min(72vmin,640px) no-repeat;opacity:.13}
+@media print{body::before{display:none}}
+</style>
+<link rel="icon" type="image/png" href="assets/logo-odasm-sm.png">
+<meta property="og:image" content="https://odasm.it/assets/logo-odasm.png">
+</head>
+<body>
+<header><div class="top"><a class="brand" href="index.html#panorama"><img src="assets/logo-odasm-sm.png" alt="" width="40" height="40"><span>ODASM Italia</span></a><nav aria-label="Principale"><a href="index.html#panorama">Panorama</a><a href="index.html#mappa">Mappa</a><a href="index.html#confronti">Confronti</a><a href="index.html#criticita">Criticità</a><a href="index.html#comunita">Comunità</a><a href="stigma.html">Stigma tecnologico</a><a href="parma.html" aria-current="page">Parma, caso pilota</a><a href="odasmia.html">Odasmia</a></nav></div></header>
+<main>
+<h1>Parma, caso pilota</h1>
+<p class="lead">La provincia di Parma ha un osservatorio locale, ODASM Parma, che raccoglie i dati dei servizi e li legge insieme a quelli pubblici. È il banco di prova da cui nasce l’osservatorio nazionale: qui si vede che cosa succede quando un territorio prova a rendere visibili i propri dati.</p>
+<p><a class="btn" href="https://parma.odasm.it" rel="noopener" data-ev="open_parma">Apri l’osservatorio di Parma</a><a class="btn" href="https://parma.odasm.it/odasm-mappa-3d-parma.html" rel="noopener" data-ev="open_parma_3d">Mappa 3D dei comuni</a></p>
+
+<h2>I numeri del 2024</h2>
+<div class="grid" id="pr"></div>
+<p class="warn">Dati del Report DAISM-DP dell’AUSL Parma 2024, ripresi dalla dashboard ODASM (aprile 2026). Nelle mappe 3D del sito di Parma i dati mancanti sono sostituiti da dati sintetici a scopo dimostrativo: qui sono usati solo i numeri del report.</p>
+
+<h2>Perché serve un caso pilota</h2>
+<p><b>Il dato locale arriva prima di quello nazionale.</b> A Parma il report 2024 è disponibile ad aprile 2026; le tabelle regionali Istat sui suicidi che questo sito mostra sono del 2021. Il territorio sa prima, ma non in un formato che gli altri possano confrontare.</p>
+<p><b>Il caso rivela ciò che gli indicatori sui servizi non vedono.</b> Su 35 suicidi, 7 erano in carico al Dipartimento di salute mentale: un indicatore basato sugli utenti vede un quinto del fenomeno. Il confronto con la media regionale (8,0 nel 2021, tasso grezzo) è solo indicativo.</p>
+<p><b>Il problema è anche di apertura.</b> L’audit open data di ODASM (nella pagina <a href="stigma.html">Stigma tecnologico</a>) mostra che il report annuale è disponibile solo in PDF e che ricoveri, TSO per distretto e accessi al Pronto Soccorso restano chiusi.</p>
+
+<h2>La rete sul territorio</h2>
+<ul>
+<li>Distretto di Parma: CSM Parma Est (Largo Palli 1) e CSM Parma Nord-Ovest (Via Vasari 13).</li>
+<li>Distretto di Fidenza: CSM Fidenza (Via Berenini 153).</li>
+<li>Distretto Sud Est: CSM Langhirano (Via Roma 42).</li>
+<li>Distretto Valli Taro e Ceno: CSM Fornovo (Via Solferino 37).</li>
+</ul>
+
+<h2>Come si collega al sito nazionale</h2>
+<p>L’osservatorio di Parma resta un sito autonomo, a parma.odasm.it, con le sue dashboard. Questa pagina riporta gli indicatori essenziali nello stesso formato dei dati nazionali, e la provincia di Parma è collegata dalla <a href="index.html#mappa">mappa</a>. Testi e dati del sito di Parma sono rilasciati sotto licenza CC BY-NC-SA 4.0.</p>
+<p class="warn">In emergenza chiama il 112. I numeri di ascolto vanno inseriti e verificati prima della pubblicazione.</p>
+</main>
+<footer>ODASM Italia, dati aperti sulla salute mentale. Fonte dei dati di Parma: AUSL Parma, ODASM, Istat.</footer>
+<script>
+const track=(n,p)=>{try{window.umami&&umami.track(n,p)}catch(e){}};
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+document.querySelectorAll("[data-ev]").forEach(a=>a.onclick=()=>track(a.dataset.ev));
+fetch("data/parma.json").then(r=>r.json()).then(d=>{document.getElementById("pr").innerHTML=d.map(x=>`<div class="num"><b>${typeof x.valore==="number"?x.valore.toLocaleString("it-IT",{maximumFractionDigits:2}):esc(x.valore)}</b><span>${esc(x.label)}</span><small>${esc(x.unita)}, ${esc(x.anno)}. ${esc(x.dettaglio)}</small></div>`).join("")}).catch(()=>{document.getElementById("pr").innerHTML='<p class="warn">Carica data/parma.json per vedere i numeri.</p>'});
+</script>
+<script defer src="net.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+[
+ {
+  "id": "suicidi_totali",
+  "label": "Suicidi in provincia di Parma",
+  "valore": 35,
+  "unita": "decessi",
+  "anno": 2024,
+  "dettaglio": "Circa 3 al mese, circa 7,8 ogni 100.000 abitanti (calcolo su 448.865 residenti, Istat 2024).",
+  "fonte": "Report DAISM-DP AUSL Parma 2024, dashboard ODASM (aprile 2026)",
+  "url": "https://odasmpr.github.io"
+ },
+ {
+  "id": "suicidi_in_carico",
+  "label": "Suicidi di persone in carico al DSM",
+  "valore": 7,
+  "unita": "decessi su 35",
+  "anno": 2024,
+  "dettaglio": "Il 20%: gli altri 28 non risultavano in carico.",
+  "fonte": "Report DAISM-DP AUSL Parma 2024, dashboard ODASM (aprile 2026)",
+  "url": "https://odasmpr.github.io"
+ },
+ {
+  "id": "ricoveri",
+  "label": "Ricoveri psichiatrici",
+  "valore": 542,
+  "unita": "ricoveri",
+  "anno": 2024,
+  "dettaglio": "In crescita del 14% rispetto al 2023.",
+  "fonte": "Report DAISM-DP AUSL Parma 2024, dashboard ODASM (aprile 2026)",
+  "url": "https://odasmpr.github.io"
+ },
+ {
+  "id": "tso",
+  "label": "Trattamenti sanitari obbligatori",
+  "valore": ">100",
+  "unita": "TSO",
+  "anno": 2024,
+  "dettaglio": "Solo SPDC dell’Ospedale Maggiore; il numero esatto non è rilasciato.",
+  "fonte": "Report DAISM-DP AUSL Parma 2024, dashboard ODASM (aprile 2026)",
+  "url": "https://odasmpr.github.io"
+ },
+ {
+  "id": "consulenze_ps",
+  "label": "Consulenze psichiatriche al Pronto Soccorso",
+  "valore": 1780,
+  "unita": "consulenze",
+  "anno": 2024,
+  "dettaglio": "In crescita del 7% sul 2023; totale consulenze ospedaliere 2.705.",
+  "fonte": "Report DAISM-DP AUSL Parma 2024, dashboard ODASM (aprile 2026)",
+  "url": "https://odasmpr.github.io"
+ },
+ {
+  "id": "consulenze_minori",
+  "label": "Consulenze SPDC su minori",
+  "valore": 95,
+  "unita": "consulenze",
+  "anno": 2024,
+  "dettaglio": "In crescita del 46% (65 nel 2023).",
+  "fonte": "Report DAISM-DP AUSL Parma 2024, dashboard ODASM (aprile 2026)",
+  "url": "https://odasmpr.github.io"
+ },
+ {
+  "id": "reingressi",
+  "label": "Reingressi entro 30 giorni",
+  "valore": 2.95,
+  "unita": "per cento",
+  "anno": 2024,
+  "dettaglio": "Soglia LEA: fino a 6,9%.",
+  "fonte": "Report DAISM-DP AUSL Parma 2024, dashboard ODASM (aprile 2026)",
+  "url": "https://odasmpr.github.io"
+ },
+ {
+  "id": "dca_ps",
+  "label": "Accessi al Pronto Soccorso per disturbi alimentari",
+  "valore": 448,
+  "unita": "accessi",
+  "anno": 2023,
+  "dettaglio": "Il 28% minorenni (circa 330 nel 2021).",
+  "fonte": "Report DAISM-DP AUSL Parma 2024, dashboard ODASM (aprile 2026)",
+  "url": "https://odasmpr.github.io"
+ },
+ {
+  "id": "popolazione",
+  "label": "Popolazione provinciale",
+  "valore": 448865,
+  "unita": "abitanti",
+  "anno": 2024,
+  "dettaglio": "Fonte Istat.",
+  "fonte": "Report DAISM-DP AUSL Parma 2024, dashboard ODASM (aprile 2026)",
+  "url": "https://odasmpr.github.io"
+ },
+ {
+  "id": "fondo",
+  "label": "Fondo regionale salute mentale per l’AUSL Parma",
+  "valore": 5.88,
+  "unita": "milioni di euro",
+  "anno": 2024,
+  "dettaglio": "Circa il 14,7% dei 40 milioni regionali.",
+  "fonte": "Report DAISM-DP AUSL Parma 2024, dashboard ODASM (aprile 2026)",
+  "url": "https://odasmpr.github.io"
+ }
+]

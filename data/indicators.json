@@ -1,0 +1,18 @@
+[
+ {
+  "id": "suicidi_grezzo_2021",
+  "label": "Suicidi 2021, tasso grezzo per 100.000 (regione di evento)",
+  "unita": "per 100.000",
+  "fonte": "Istat, Indagine sulle cause di morte (tav. 5.5, Annuario statistico regionale Valle d’Aosta 2025)",
+  "livello_minimo": "regione",
+  "nota": "Tasso grezzo, non standardizzato per età: i confronti risentono dell’età media. Italia 6,5. Molise e Valle d’Aosta hanno 13 e 15 casi: valori instabili."
+ },
+ {
+  "id": "sism_utenti_10k",
+  "label": "Utenti dei servizi di salute mentale per 10.000 adulti",
+  "unita": "per 10.000 adulti",
+  "fonte": "Ministero della Salute, SISM",
+  "livello_minimo": "regione",
+  "nota": "Tassi standardizzati 2023. Italia 169,5; Abruzzo senza dati; completare le altre regioni dal Rapporto Salute Mentale 2023 del Ministero."
+ }
+]
