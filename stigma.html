@@ -34,13 +34,14 @@ main,footer{position:relative;z-index:1}@media print{#net{display:none}}
 .brand{display:flex;align-items:center;gap:.6rem}.brand img{height:40px;width:auto;display:block}
 body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:url(assets/logo-odasm.png) center/min(72vmin,640px) no-repeat;opacity:.13}
 @media print{body::before{display:none}}
+.brand{line-height:1.15}.brand span{display:flex;flex-direction:column}.brand b{font:700 1.15rem var(--hd)}.brand small{font:400 .72rem/1.25 system-ui,-apple-system,sans-serif;color:var(--mut);max-width:26ch}
 </style>
 <link rel="icon" type="image/png" href="assets/logo-odasm-sm.png">
 <meta property="og:image" content="https://odasm.it/assets/logo-odasm.png">
 </head>
 <body>
-<header><div class="top"><a class="brand" href="index.html#panorama"><img src="assets/logo-odasm-sm.png" alt="" width="40" height="40"><span>ODASM Italia</span></a>
-<nav aria-label="Principale"><a href="index.html#panorama">Panorama</a><a href="index.html#mappa">Mappa</a><a href="index.html#confronti">Confronti</a><a href="index.html#criticita">Criticità</a><a href="index.html#comunita">Comunità</a><a href="stigma.html" aria-current="page">Stigma tecnologico</a><a href="parma.html">Parma, caso pilota</a><a href="odasmia.html">Odasmia</a></nav></div></header>
+<header><div class="top"><a class="brand" href="index.html"><img src="assets/logo-odasm-sm.png" alt="" width="40" height="40"><span><b>ODASM Italia</b><small>Osservatorio Dati Aperti Salute Mentale Nazionale</small></span></a>
+<nav aria-label="Principale"><a href="index.html#mappa">Mappa</a><a href="index.html#criticita">Criticità</a><a href="index.html#comunita">Comunità</a><a href="stigma.html" aria-current="page">Stigma tecnologico</a><a href="parma.html">Parma, caso pilota</a><a href="index.html#metodo">Metodo</a><a href="contatti.html">Contatti</a></nav></div></header>
 <main>
 <h1>Stigma tecnologico: la fotografia dei dati</h1>
 <p class="lead">Un dato non è neutro: decide chi si vede, con quale nome viene chiamato e quando arriva. Quando mancano i numeri, o arrivano tardi, o descrivono le persone con le categorie dei servizi, il silenzio statistico diventa una forma di stigma strutturale (una “scienza non fatta”, per dirla con la sociologia della conoscenza).</p>
@@ -63,7 +64,6 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
 <tr><td>Suicidi (Istat)</td><td>Regione di evento</td><td>Tabelle in annuari PDF</td><td>Molise 13 casi e Valle d’Aosta 15 nel 2021: tassi instabili. Tasso grezzo, non standardizzato per età.</td></tr>
 <tr><td>Suicidi con assistenza pregressa</td><td>Provincia (Parma), 2024</td><td>Report PDF AUSL</td><td>Non trovato a livello nazionale o regionale. Non è chiaro che cosa conti come “in carico” e per quanto tempo.</td></tr>
 <tr><td>Social e benessere giovanile (HBSC)</td><td>Regioni</td><td>Schede PDF</td><td>Niente file da scaricare; valori da estrarre a mano.</td></tr>
-<tr><td>Confronti europei</td><td>Paesi</td><td>Database aperti</td><td>IHME ferma al 2017 nella versione usata qui; OMS non raggiunta in questo lavoro.</td></tr>
 </table></div>
 <h3>Indice di apertura per Parma</h3>
 <p>Dall’audit open data di ODASM (aprile 2026): quali fonti sulla salute mentale in provincia si possono scaricare.</p>
